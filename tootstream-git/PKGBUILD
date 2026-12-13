@@ -17,6 +17,7 @@ depends=(python-mastodon
          python-click
          python-colored
          python-emoji
+         python-dateutil
          python-pytimeparse
          python-setuptools)
 makedepends=(git)

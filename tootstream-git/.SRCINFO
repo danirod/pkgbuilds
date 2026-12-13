@@ -11,6 +11,7 @@ pkgbase = tootstream-git
 	depends = python-click
 	depends = python-colored
 	depends = python-emoji
+	depends = python-dateutil
 	depends = python-pytimeparse
 	depends = python-setuptools
 	provides = tootstream
