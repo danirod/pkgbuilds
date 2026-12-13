@@ -10,3 +10,9 @@ oldver.json~
 
 # pacman packages
 *.pkg.tar.zst
+
+# pkgctl
+*-build.log
+*-check.log
+*-namcap.log
+*-package.log
