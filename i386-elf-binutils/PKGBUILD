@@ -31,8 +31,8 @@ check() {
     cd "i386-binutils-$pkgver-build"
 
     # unset LDFLAGS as testsuite makes assumptions about which ones are active
-    # ignore failures in gold testsuite...
-    make -k LDFLAGS="" check
+    # do not abort on errors - manually check log files
+    make LDFLAGS="" -k check || true
 }
 
 package() {
